@@ -1,0 +1,111 @@
+.workspace-english {
+
+  --english-serif: "Iowan Old Style", "Palatino Linotype", "Noto Serif CJK SC", "Songti SC", Georgia, serif;
+}
+.english-masthead-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 20px;
+  margin-bottom: 15px;
+}
+.english-masthead h1 {
+  min-width: 0;
+  font: 800 clamp(1.6rem, 3.5vw, 2.55rem)/1.14 var(--english-serif);
+  letter-spacing: -.055em;
+  overflow-wrap: anywhere;
+}
+.english-filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px 14px;
+  border-bottom: 1px solid var(--line);
+}
+.english-types { display: flex; flex-wrap: wrap; gap: 0 clamp(2px, 1.6vw, 17px); }
+.english-types button {
+  min-height: 44px;
+  padding: 6px 9px;
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  font-size: .94rem;
+}
+.english-types button:hover { color: var(--ink); }
+.english-types button[aria-pressed="true"] { color: var(--accent); border-color: currentColor; font-weight: 750; }
+.english-options summary { min-height: 44px; background: transparent; border: 0; color: var(--muted); padding-inline: 6px; }
+.english-options summary:hover { color: var(--accent); }
+.english-options .filter-menu label { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: .9rem; }
+
+.workspace-english .result-heading { margin-block: 20px 9px; }
+.workspace-english .result-heading h2 { font-size: 1.1rem; }
+.workspace-english .result-count { color: var(--muted-soft); }
+.english-entries {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+  gap: 12px;
+}
+.english-entries li { display: flex; position: relative; min-width: 0; }
+.english-entry {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  padding: 15px 16px 17px 24px;
+  text-align: left;
+  color: var(--ink);
+  background: linear-gradient(90deg, transparent 10px, #ebc5b1 10px 11px, transparent 11px), var(--surface-raised);
+  border: 1px solid var(--line);
+  border-radius: 5px 11px 11px 5px;
+  overflow-wrap: anywhere;
+}
+.english-entry:hover { border-color: #b77b60; }
+.english-entry-meta { display: flex; align-items: center; gap: 8px; color: var(--muted-soft); font-size: .82rem; }
+.english-entry-meta time { margin-left: auto; white-space: nowrap; }
+.english-entry-meta svg { color: var(--accent); }
+.english-entry-type {
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+.english-entry-title {
+  display: block;
+  position: relative;
+  padding-right: 23px;
+  font: 700 clamp(1.21rem, 2.2vw, 1.65rem)/1.25 var(--english-serif);
+}
+.english-entry-title svg { position: absolute; right: 0; top: .18em; color: var(--accent); }
+.english-entry-excerpt, .english-entry-example {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: .94rem;
+}
+.english-entry-example { border-top: 1px dashed var(--line); padding-top: 7px; }
+.english-check { flex-shrink: 0; align-self: center; margin: 0 9px 0 0; }
+.english-note-content .empty-state { border-block: 1px solid var(--line); background: var(--surface); min-height: 152px; }
+.english-note-content .empty-icon { color: var(--accent); background: var(--accent-soft); }
+.workspace-english .connection-alert { color: var(--ink); background: var(--surface); border-color: var(--line); font-size: .88rem; }
+.workspace-english .inline-error { color: #792936; background: #fce9e9; border-color: #dfaeb0; }
+
+@media (max-width: 790px) {
+  .workspace-english .mobile-nav .nav-item.is-current { color: var(--accent); background: var(--accent-soft); box-shadow: inset 0 2px var(--accent); }
+  .workspace-english .main-content { padding-top: 16px; }
+}
+@media (max-width: 560px) {
+  .english-masthead-row { margin-bottom: 10px; }
+  .english-review-link { min-height: 44px; padding-inline: 8px; }
+  .workspace-english .result-heading { margin-top: 12px; }
+  .english-entries { grid-template-columns: minmax(0, 1fr); gap: 9px; }
+  .english-entry { padding-block: 11px 13px; }
+}
+.english-entry-excerpt { white-space: pre-line; }

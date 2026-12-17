@@ -1,0 +1,25 @@
+.workspace-map .page-intro {
+  min-height: clamp(132px, 22vw, 245px); align-items: flex-end; padding: clamp(14px, 3vw, 28px); margin-bottom: 14px;
+  background: linear-gradient(90deg, #0c291fcc, #1335273a 75%), linear-gradient(0deg, #091c16c9, transparent 76%),
+    url("/library-landscape.webp") center 53% / cover;
+  border: 1px solid #7daa9485; border-radius: 19px; text-shadow: 0 2px 6px #081b13;
+}
+.workspace-map .page-intro h1 { font-size: clamp(1.8rem, 4vw, 3.45rem); letter-spacing: .01em; }
+.workspace-map .page-intro p { color: #e6f9ec; }
+.workspace-review .page-intro {
+  min-height: clamp(132px, 21vw, 221px); align-items: flex-end; padding: clamp(15px, 3vw, 30px); margin-bottom: 15px;
+  background: linear-gradient(90deg, #2f1a43 1%, #321b48ea 26%, #36204572 62%, #3220481a 80%),
+    url("/library-anime.webp") right 45% / cover;
+  border: 2px solid #de8dc5; border-radius: 18px; box-shadow: 4px 4px #9f5a95;
+  text-shadow: 0 2px 6px #291939;
+}
+.workspace-review .page-intro h1 { font-size: clamp(1.8rem, 4vw, 3.4rem); color: #fff1fb; }
+.workspace-review .page-intro p { color: #ffe0f2; }
+.workspace-review .review-filters .chip { min-height: 39px; }
+@media (max-width: 790px) {
+  .workspace-map .map-leaves button, .workspace-review .review-filters .chip { min-height: 44px; }
+}
+@media (max-width: 480px) {
+  .workspace-map .page-intro { align-items: start; background-position: center, center, 60% 50%; }
+  .workspace-map .select-field { min-width: 0; max-width: 100%; }
+}
